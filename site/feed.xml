@@ -4,7 +4,14 @@
     <title>Drama Ready</title>
     <link>https://dvelton.github.io/drama-ready/</link>
     <description>Complete K-drama, C-drama, and J-drama seasons, ordered by original-release finale date.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 12:25:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:25:57 GMT</lastBuildDate>
+    <item>
+      <title>Silent Echoes - Season 1</title>
+      <link>https://dvelton.github.io/drama-ready/#show-75892-season-1</link>
+      <guid isPermaLink="false">show-75892-season-1:2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>14 episodes. Original-release finale: 2026-11-29. Check your streaming service for regional access and subtitles.</description>
+    </item>
     <item>
       <title>Bound by Time - Season 1</title>
       <link>https://dvelton.github.io/drama-ready/#show-96051-season-1</link>
@@ -697,13 +704,6 @@
       <guid isPermaLink="false">show-91925-season-1:2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
       <description>63 episodes. Original-release finale: 2026-10-26. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>Love Song in the Glimmer - Season 1</title>
-      <link>https://dvelton.github.io/drama-ready/#show-93782-season-1</link>
-      <guid isPermaLink="false">show-93782-season-1:2026-10-25</guid>
-      <pubDate>Sun, 25 Oct 2026 12:00:00 GMT</pubDate>
-      <description>69 episodes. Original-release finale: 2026-10-25. Check your streaming service for regional access and subtitles.</description>
     </item>
   </channel>
 </rss>
