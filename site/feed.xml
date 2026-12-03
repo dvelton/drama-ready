@@ -4,7 +4,7 @@
     <title>Drama Ready</title>
     <link>https://dvelton.github.io/drama-ready/</link>
     <description>Complete K-drama, C-drama, and J-drama seasons, ordered by original-release finale date.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 12:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:36:23 GMT</lastBuildDate>
     <item>
       <title>A Love Long in the Making - Season 1</title>
       <link>https://dvelton.github.io/drama-ready/#show-96208-season-1</link>
@@ -18,6 +18,13 @@
       <guid isPermaLink="false">show-78584-season-1:2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <description>30 episodes. Original-release finale: 2026-12-01. Check your streaming service for regional access and subtitles.</description>
+    </item>
+    <item>
+      <title>Fight to the end - Season 2</title>
+      <link>https://dvelton.github.io/drama-ready/#show-93164-season-2</link>
+      <guid isPermaLink="false">show-93164-season-2:2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>14 episodes. Original-release finale: 2026-12-01. Check your streaming service for regional access and subtitles.</description>
     </item>
     <item>
       <title>Taming the Husband - Season 1</title>
@@ -697,13 +704,6 @@
       <guid isPermaLink="false">show-95185-season-1:2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
       <description>29 episodes. Original-release finale: 2026-11-01. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>Shi Ba Sui Tai Nai Nai Jia Dao, Chong Zheng Jia Zu Rong Yao - Season 5</title>
-      <link>https://dvelton.github.io/drama-ready/#show-85414-season-5</link>
-      <guid isPermaLink="false">show-85414-season-5:2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 12:00:00 GMT</pubDate>
-      <description>102 episodes. Original-release finale: 2026-10-31. Check your streaming service for regional access and subtitles.</description>
     </item>
   </channel>
 </rss>
