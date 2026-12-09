@@ -4,13 +4,27 @@
     <title>Drama Ready</title>
     <link>https://dvelton.github.io/drama-ready/</link>
     <description>Complete K-drama, C-drama, and J-drama seasons, ordered by original-release finale date.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 12:27:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:32:27 GMT</lastBuildDate>
+    <item>
+      <title>Save Me From Evil - Season 1</title>
+      <link>https://dvelton.github.io/drama-ready/#show-95977-season-1</link>
+      <guid isPermaLink="false">show-95977-season-1:2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>24 episodes. Original-release finale: 2026-12-09. Check your streaming service for regional access and subtitles.</description>
+    </item>
     <item>
       <title>Accidentally Come Back - Season 1</title>
       <link>https://dvelton.github.io/drama-ready/#show-96055-season-1</link>
       <guid isPermaLink="false">show-96055-season-1:2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <description>24 episodes. Original-release finale: 2026-12-08. Check your streaming service for regional access and subtitles.</description>
+    </item>
+    <item>
+      <title>Still a Family - Season 1</title>
+      <link>https://dvelton.github.io/drama-ready/#show-86090-season-1</link>
+      <guid isPermaLink="false">show-86090-season-1:2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>34 episodes. Original-release finale: 2026-12-08. Check your streaming service for regional access and subtitles.</description>
     </item>
     <item>
       <title>The Story Untold - Season 1</title>
@@ -690,20 +704,6 @@
       <guid isPermaLink="false">show-95305-season-1:2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
       <description>27 episodes. Original-release finale: 2026-11-10. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>Wu Shen Dao - Season 1</title>
-      <link>https://dvelton.github.io/drama-ready/#show-95512-season-1</link>
-      <guid isPermaLink="false">show-95512-season-1:2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <description>15 episodes. Original-release finale: 2026-11-09. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>The Script of Fate - Season 1</title>
-      <link>https://dvelton.github.io/drama-ready/#show-95474-season-1</link>
-      <guid isPermaLink="false">show-95474-season-1:2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <description>78 episodes. Original-release finale: 2026-11-08. Check your streaming service for regional access and subtitles.</description>
     </item>
   </channel>
 </rss>
