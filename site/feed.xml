@@ -4,7 +4,21 @@
     <title>Drama Ready</title>
     <link>https://dvelton.github.io/drama-ready/</link>
     <description>Complete K-drama, C-drama, and J-drama seasons, ordered by original-release finale date.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 12:31:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:29:27 GMT</lastBuildDate>
+    <item>
+      <title>Hakone Ekiden: Our Story - Season 1</title>
+      <link>https://dvelton.github.io/drama-ready/#show-95807-season-1</link>
+      <guid isPermaLink="false">show-95807-season-1:2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <description>10 episodes. Original-release finale: 2026-12-12. Check your streaming service for regional access and subtitles.</description>
+    </item>
+    <item>
+      <title>Not yours - Season 1</title>
+      <link>https://dvelton.github.io/drama-ready/#show-92553-season-1</link>
+      <guid isPermaLink="false">show-92553-season-1:2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <description>12 episodes. Original-release finale: 2026-12-12. Check your streaming service for regional access and subtitles.</description>
+    </item>
     <item>
       <title>Clandestine Mission - Season 1</title>
       <link>https://dvelton.github.io/drama-ready/#show-87327-season-1</link>
@@ -690,20 +704,6 @@
       <guid isPermaLink="false">show-94853-season-1:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
       <description>6 episodes. Original-release finale: 2026-11-12. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>The Bait - Season 1</title>
-      <link>https://dvelton.github.io/drama-ready/#show-95565-season-1</link>
-      <guid isPermaLink="false">show-95565-season-1:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <description>60 episodes. Original-release finale: 2026-11-12. Check your streaming service for regional access and subtitles.</description>
-    </item>
-    <item>
-      <title>The Confession Truth - Season 1</title>
-      <link>https://dvelton.github.io/drama-ready/#show-94262-season-1</link>
-      <guid isPermaLink="false">show-94262-season-1:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <description>35 episodes. Original-release finale: 2026-11-12. Check your streaming service for regional access and subtitles.</description>
     </item>
   </channel>
 </rss>
